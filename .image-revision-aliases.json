@@ -4,13 +4,52 @@
   "versions": [
     {
       "version": {
-        "env": "REDIS86"
+        "env": "REDIS812"
       },
       "variants": [
         {
           "short": [
             "{minor}",
             "{major}"
+          ],
+          "full": "{version}"
+        }
+      ]
+    },
+    {
+      "version": {
+        "env": "REDIS810"
+      },
+      "variants": [
+        {
+          "short": [
+            "{minor}"
+          ],
+          "full": "{version}"
+        }
+      ]
+    },
+    {
+      "version": {
+        "env": "REDIS88"
+      },
+      "variants": [
+        {
+          "short": [
+            "{minor}"
+          ],
+          "full": "{version}"
+        }
+      ]
+    },
+    {
+      "version": {
+        "env": "REDIS86"
+      },
+      "variants": [
+        {
+          "short": [
+            "{minor}"
           ],
           "full": "{version}"
         }

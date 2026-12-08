@@ -1,6 +1,6 @@
 -include env_make
 
-REDIS_VER ?= 8.6.9
+REDIS_VER ?= 8.12.1
 REDIS_VER_MINOR = $(shell echo "${REDIS_VER}" | grep -oE '^[0-9]+\.[0-9]+')
 
 TAG ?= $(REDIS_VER_MINOR)
