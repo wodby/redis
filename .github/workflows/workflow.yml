@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  REDIS812: '8.12.1'
+  REDIS812: '8.12.2'
   REDIS810: '8.10.4'
   REDIS88: '8.8.5'
   REDIS86: '8.6.9'
